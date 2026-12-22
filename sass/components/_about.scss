@@ -7,3 +7,50 @@
         @extend %title
     }
 }
+
+.about-content {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+
+  @media screen and (min-width: 768px) {
+    flex-direction: row;
+    align-items: center;
+    gap: 54px;
+  }
+
+  @media screen and (min-width: 1280px) {
+    gap: 90px;
+  }
+}
+
+.about-text {
+  font-size: 16px;
+  line-height: 1.25;
+
+  @media screen and (min-width: 768px) {
+    font-size: 20px;
+    flex-basis: 50%;
+    max-width: 322px;
+  }
+
+  @media screen and (min-width: 1280px) {
+    font-size: 22px;
+    max-width: 510px;
+  }
+}
+
+.about-img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+
+//   @media screen and (min-width: 768px) {
+//     width: 344px; // ширина под планшет
+//     flex-shrink: 0;
+//   }
+
+//   @media screen and (min-width: 1280px) {
+//     width: 632px; // ширина под десктоп
+//   }
+}
