@@ -1,0 +1,93 @@
+
+
+
+  .store {
+  padding: 100px 0 60px;
+
+  @media (min-width: 768px) {
+    padding: 100px 0;
+  }
+
+  &-title {
+    position: relative;
+    margin: 0 0 32px;
+    font-size: 24px;
+    font-weight: 700;
+    text-transform: uppercase;
+    overflow: hidden;
+
+    &::after {
+      content: "";
+      position: absolute;
+      top: 50%;
+      left: 120px;
+      right: 0;
+      height: 1px;
+      background-color: #111111;
+    }
+
+    @media (min-width: 768px) {
+      font-size: 44px;
+
+      &::after {
+        left: 205px;
+      }
+    }
+  }
+
+  &-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px 16px;
+
+    @media (min-width: 768px) {
+      gap: 32px 24px;
+    }
+
+    @media (min-width: 1280px) {
+      gap: 40px 28px;
+    }
+  }
+
+  &-card {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  &-img {
+    display: block;
+    width: 100%;
+    max-width: 136px;
+    height: auto;
+    aspect-ratio: 136 / 155;
+    object-fit: cover;
+
+    @media (min-width: 768px) {
+      max-width: 344px;
+    }
+
+    @media (min-width: 1280px) {
+      max-width: 600px;
+    }
+  }
+
+  &-meta {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  &-name {
+    margin: 0;
+    font-size: 15px;
+    font-weight: 400;
+    color: #111111;
+  }
+
+  &-price {
+    font-size: 14px;
+    font-weight: 400;
+    color: #666666;
+  }
+}

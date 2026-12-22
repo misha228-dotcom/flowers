@@ -1,56 +1,86 @@
-@use "../utils/placeholder";
+.about {
+  padding: 100px 0 60px;
 
-.about{
-    padding: 30px 0px;
+  @media (min-width: 768px) {
+    padding: 100px 0;
+  }
 
-    &-title{
-        @extend %title
+  &-title {
+    position: relative;
+    margin: 0 0 32px;
+    font-size: 24px;
+    font-weight: 700;
+    text-transform: uppercase;
+    overflow: hidden;
+
+    &::after {
+      content: "";
+      position: absolute;
+      top: 50%;
+      left: 140px;
+      right: 0;
+      height: 1px;
+      background-color: #111111;
     }
-}
 
-.about-content {
-  display: flex;
-  flex-direction: column;
-  gap: 16px;
+    @media (min-width: 768px) {
+      font-size: 44px;
 
-  @media screen and (min-width: 768px) {
-    flex-direction: row;
-    align-items: center;
-    gap: 54px;
+      &::after {
+        left: 230px;
+      }
+    }
   }
 
-  @media screen and (min-width: 1280px) {
-    gap: 90px;
+  &-content {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+
+    @media (min-width: 768px) {
+      flex-direction: row;
+      align-items: center;
+      justify-content: space-between;
+      gap: 54px;
+    }
+
+    @media (min-width: 1280px) {
+      gap: 90px;
+    }
   }
-}
 
-.about-text {
-  font-size: 16px;
-  line-height: 1.25;
+  &-text {
+    margin: 0 0 16px;
+    font-size: 16px;
 
-  @media screen and (min-width: 768px) {
-    font-size: 20px;
-    flex-basis: 50%;
-    max-width: 322px;
+    @media (min-width: 768px) {
+      font-size: 20px;
+      max-width: 340px;
+    }
+
+    @media (min-width: 1280px) {
+      font-size: 22px;
+      max-width: 520px;
+    }
   }
 
-  @media screen and (min-width: 1280px) {
-    font-size: 22px;
-    max-width: 510px;
+  &-img {
+    display: block;
+    width: 100%;
+    max-width: 344px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 0 120px 120px 0;
+
+    @media (min-width: 768px) {
+      max-width: 420px;
+      height: 280px;
+    }
+
+    @media (min-width: 1280px) {
+      max-width: 632px;
+      height: 360px;
+      border-radius: 0 200px 200px 0;
+    }
   }
-}
-
-.about-img {
-  width: 100%;
-  height: auto;
-  object-fit: cover;
-
-//   @media screen and (min-width: 768px) {
-//     width: 344px; // ширина под планшет
-//     flex-shrink: 0;
-//   }
-
-//   @media screen and (min-width: 1280px) {
-//     width: 632px; // ширина под десктоп
-//   }
 }
